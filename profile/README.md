@@ -12,7 +12,7 @@
 | :--- | :--- |
 | [**`feedback`**](https://github.com/codepdflabs/feedback) | Public issue tracker & community discussions — bug reports, feature requests, new PDF libraries, templates, and MCP/Skill feedback |
 | [**`codepdf-mcp`**](https://github.com/codepdflabs/codepdf-mcp) | Remote Streamable HTTP MCP server (`https://mcp.codepdf.dev`), official MCP Registry manifest (`dev.codepdf/codepdf`), and client configs |
-| [**`skills`**](https://github.com/codepdflabs/skills) | Official CodePDF Agent Skills (`SKILL.md`), references, and zero-dependency CLI for AI coding agents |
+| [**`agent-skills`**](https://github.com/codepdflabs/agent-skills) | Official CodePDF Agent Skills (`SKILL.md`), references, and zero-dependency CLI for AI coding agents |
 
 ## AI IDE Plugins & Extensions
 
@@ -42,7 +42,7 @@ claude mcp add --transport http codepdf https://mcp.codepdf.dev
 gemini extensions install https://github.com/codepdflabs/codepdf-gemini-extension
 
 # Universal Agent Skill (Claude, Cursor, Codex, Copilot, Gemini, etc.)
-npx skills add codepdflabs/skills
+npx skills add codepdflabs/agent-skills
 ```
 
 ## Supported Runtimes (23 PDF Libraries)
